@@ -69,7 +69,7 @@ input:focus{border-color:#1D9E75;box-shadow:0 0 0 2px rgba(29,158,117,.12)}
       <div class="clausula">Entre <strong>THE ORG INC.</strong>, corporacion con fines de lucro constituida bajo las leyes del Estado de Florida, Estados Unidos, con numero de registro P19000035846 (FEI/EIN: 85-1409293), representada por su representante legal (en adelante, "The Org Inc."), y <strong><span id="p-nombre">[Nombre completo del Prestador]</span></strong>, mayor de edad, identificado con documento de identidad N.&ordm; <strong><span id="p-doc">[documento indicado al firmar]</span></strong>, con domicilio en <strong><span id="p-dom">[ciudad y pais indicados al firmar]</span></strong> (en adelante, "el Prestador"), acuerdan celebrar el presente Contrato:</div>
       <div class="clausula"><strong>1. OBJETO E INDEPENDENCIA:</strong> El Prestador ejecutara servicios remotos de Asistente Virtual<span id="c1-eq"></span> como contratista independiente. Las partes reconocen que no existe relacion laboral, subordinacion, sociedad ni mandato. El Prestador no tendra derecho a beneficios laborales tales como seguro medico, prestaciones sociales, utilidades o vacaciones de ley, sin perjuicio de lo pactado en la clausula 9, y es el unico responsable de declarar y pagar sus impuestos y su seguridad social conforme a las leyes de su pais de residencia.</div>
       <div class="clausula"><strong>2. DURACION:</strong> Tres (3) meses, renovandose automaticamente por periodos iguales salvo aviso escrito en contrario de cualquiera de las partes con al menos quince (15) dias de anticipacion.</div>
-      <div class="clausula"><strong>3. MODALIDAD:</strong> Servicio remoto. Disponibilidad acordada: <span id="c3-horario">Full time 8h/dia | Part-time 4h/dia, de lunes a viernes</span>. El Prestador registrara en TeamLogger el tiempo efectivamente trabajado, que es la base para calcular sus honorarios, y pausara el registro durante descansos. Las horas con actividad registrada inferior al 60% no se consideran horas efectivamente ejecutadas.</div>
+      <div class="clausula"><strong>3. MODALIDAD:</strong> Servicio remoto. Jornada acordada: <span id="c3-horario">60 horas semanales</span>. El Prestador registrara en TeamLogger el tiempo efectivamente trabajado, que es la base para calcular sus honorarios, y pausara el registro durante descansos. Las horas con actividad registrada inferior al 60% no se consideran horas efectivamente ejecutadas.</div>
       <div class="clausula"><strong>4. HONORARIOS:</strong> <span id="c4-honor">Full time desde $400 USD/mes | Part-time desde $200 USD/mes.</span> El pago es quincenal: se efectua por quincena (del 1 al 15 y del 16 al ultimo dia del mes), dentro de los diez (10) dias siguientes al cierre de cada quincena, via Zelle, PayPal o banco habilitado; cualquier comision de la plataforma de pago corre por cuenta del Prestador. El Prestador debe completar minimo 14 dias post-entrenamiento para ser elegible al primer pago; si la relacion termina dentro de ese periodo por incumplimiento o abandono, se liquidaran unicamente las horas debidamente validadas.</div>
       <div class="clausula"><strong>5. TERMINACION:</strong> El Prestador debe notificar con 15 dias de anticipacion. The Org Inc. puede terminar inmediatamente por incumplimiento grave, incumplimiento de los estandares de calidad del servicio, fraude o mal uso de TeamLogger, eliminacion o alteracion no autorizada de informacion, faltas de respeto o violacion de confidencialidad.</div>
       <div class="clausula"><strong>6. OBSERVACIONES DE CALIDAD Y CUMPLIMIENTO:</strong> Las observaciones de calidad, reportes de desviacion y requerimientos de mejora comunicados al Prestador por Slack (mensajes o llamadas), WhatsApp o correo electronico, por el Manager del equipo correspondiente o por la administracion de The Org Inc., constituyen notificaciones formales de cumplimiento contractual y deben ser atendidos por el Prestador. Si, despues de recibirlos, no se evidencia una mejora debida, el Manager del equipo correspondiente, en representacion de The Org Inc., podra dar por finalizado el contrato. Las faltas graves podran dar lugar a la terminacion inmediata sin notificaciones previas.</div>
@@ -78,7 +78,8 @@ input:focus{border-color:#1D9E75;box-shadow:0 0 0 2px rgba(29,158,117,.12)}
       <div class="clausula"><strong>9. VACACIONES:</strong> The Org Inc. otorgara vacaciones colectivas en diciembre, las cuales seran pagadas, a los prestadores con minimo 1 ano continuo de servicio.</div>
       <div class="clausula"><strong>10. CONDUCTA Y REPUTACION:</strong> Durante la vigencia del contrato y despues de su terminacion, el Prestador se abstendra de: (a) proferir amenazas, intimidaciones o presiones contra The Org Inc., sus directivos, managers o colaboradores; (b) publicar o difundir, en redes sociales o cualquier plataforma, informacion falsa, difamatoria o enganosa sobre The Org Inc. o sus colaboradores, asi como informacion confidencial; y (c) usar las cuentas, perfiles o canales de The Org Inc. para fines no autorizados. Cualquier reclamo, incluidos los de pago, debera presentarse por escrito a la administracion de The Org Inc., que lo revisara de buena fe. Esta clausula no limita el derecho del Prestador a acudir a las autoridades competentes. Su incumplimiento faculta a The Org Inc. a reclamar danos y perjuicios y a ejercer las acciones que correspondan.</div>
       <div class="clausula"><strong>11. CUMPLIMIENTO FISCAL:</strong> El Prestador declara que ejecutara los servicios fuera del territorio de los Estados Unidos y se compromete a entregar debidamente firmado el formulario fiscal que corresponda (IRS W-8BEN) antes de recibir su primer pago.</div>
-      <div class="clausula"><strong>12. LEY APLICABLE Y FIRMA ELECTRONICA:</strong> Este contrato se regira por las leyes del Estado de Florida, Estados Unidos, y las partes se someten a los tribunales estatales o federales ubicados en Florida. Las partes reconocen plena validez legal y fuerza vinculante a la firma electronica conforme a la ley federal ESIGN Act y la ley UETA de Florida.</div>
+      <div class="clausula" id="c-feriados" style="display:none"><strong>12. FERIADOS RECONOCIDOS Y REMUNERADOS:</strong> Para el año calendario <span id="feriados-anio"></span>, la empresa reconoce los siguientes feriados: <span id="feriados-lista"></span>. Los feriados enumerados serán días de descanso remunerado. El Prestador no estará obligado a prestar servicios en esas fechas ni a recuperar las horas correspondientes. Cuando descanse en un feriado, recibirá el pago equivalente a las horas que normalmente estuvieran programadas para ese día, calculado a la tarifa horaria ordinaria pactada. Si decide voluntariamente trabajar durante un feriado, recibirá únicamente la remuneración ordinaria correspondiente a ese día, calculada a la tarifa horaria ordinaria pactada; no se aplicará recargo adicional ni pago doble, ni se acumulará una segunda remuneración por el mismo feriado. El trabajo durante un feriado será opcional y, si se realiza, deberá registrarse en TeamLogger. La remuneración de los feriados no establece un salario mensual fijo ni modifica la tarifa por hora.</div>
+      <div class="clausula"><strong>13. LEY APLICABLE Y FIRMA ELECTRONICA:</strong> Este contrato se regira por las leyes del Estado de Florida, Estados Unidos, y las partes se someten a los tribunales estatales o federales ubicados en Florida. Las partes reconocen plena validez legal y fuerza vinculante a la firma electronica conforme a la ley federal ESIGN Act y la ley UETA de Florida.</div>
       <div class="clausula" style="border-top:1px solid #eee;padding-top:.875rem;margin-top:.875rem;font-style:italic;color:#6A6A6F">The Org Inc. manifiesta su aceptacion al emitir y enviar este documento para firma electronica. Al firmar, el Prestador confirma haber leido, comprendido y aceptado todas las clausulas descritas.</div>
     </div>
 
@@ -114,37 +115,59 @@ var SB_URL='https://bbsynbigouzitbjxaqdh.supabase.co';
 var SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJic3luYmlnb3V6aXRianhhcWRoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg2NzkyMjcsImV4cCI6MjA5NDI1NTIyN30.Hg0bvxnQq2IOOhPhRxolTAHRldideYSiEBVmYgk1LgU';
 var ADMIN='theorgint@gmail.com';
 var RESEND=SB_URL+'/functions/v1/resend-email';
-var VERSION='2026-12-v4';
+var VERSION='2026-12-v6';
 
-function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function okModalWithRate(modal, tarifa){return tarifa && !isNaN(parseFloat(tarifa)) && parseFloat(tarifa)>0 ? modal+' · Tarifa $'+parseFloat(tarifa).toFixed(2)+' USD/HORA' : modal;}
+
+function annualRecognizedHolidays(year){
+  function nthWeekday(y,m,weekday,n){var first=new Date(Date.UTC(y,m,1));var offset=(weekday-first.getUTCDay()+7)%7;return new Date(Date.UTC(y,m,1+offset+7*(n-1)));}
+  function lastWeekday(y,m,weekday){var last=new Date(Date.UTC(y,m+1,0));var offset=(last.getUTCDay()-weekday+7)%7;return new Date(Date.UTC(y,m+1,-offset));}
+  var list=[
+    {name:'Martin Luther King Jr. Day',date:nthWeekday(year,0,1,3)},
+    {name:'Presidents’ Day',date:nthWeekday(year,1,1,3)},
+    {name:'Memorial Day',date:lastWeekday(year,4,1)},
+    {name:'Independence Day',date:new Date(Date.UTC(year,6,4))},
+    {name:'Labor Day',date:nthWeekday(year,8,1,1)},
+    {name:'Indigenous Peoples’ Day',date:nthWeekday(year,9,1,2)},
+    {name:'Veterans’ Day',date:new Date(Date.UTC(year,10,11))},
+    {name:'Thanksgiving Day',date:nthWeekday(year,10,4,4)}
+  ];
+  var fmt=new Intl.DateTimeFormat('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  return list.map(function(h){var d=fmt.format(h.date);return h.name+': '+d.charAt(0).toUpperCase()+d.slice(1);});
+}
 
 (function(){
   var p=new URLSearchParams(window.location.search);
   var nombre=p.get('nombre')||'';
   var equipo=p.get('equipo')||'—';
   var salario=p.get('salario')||'—';
-  var modal=p.get('modal')||'Full time';
-  var tarifa=p.get('tarifa')||'';
-  var horasDia=p.get('horas_dia')||'';
-  var diasSemana=p.get('dias_semana')||'';
-  var diasTexto=p.get('dias_texto')||'';
-  var horasSemana=p.get('horas_semana')||'';
+  var isPaulaContract=(nombre==='Paula Milena Echeverria Diaz');
+  var modal=p.get('modal')||(isPaulaContract?'60 horas semanales':'Full time');
+  var tarifa=p.get('tarifa')||(isPaulaContract?'2.50':'');
+  var horasSemana=p.get('horas_semana')||(isPaulaContract?'60':'');
+  var holidayYear=parseInt(p.get('feriados_anio')||'',10)||new Date().getFullYear();
+  if(isPaulaContract || p.get('feriados')==='1'){
+    var holidayBox=document.getElementById('c-feriados');
+    if(holidayBox){holidayBox.style.display='block';document.getElementById('feriados-anio').textContent=String(holidayYear);document.getElementById('feriados-lista').textContent=annualRecognizedHolidays(holidayYear).join('; ');}
+  }
   if(nombre){ document.getElementById('d-nombre').textContent=nombre; document.getElementById('p-nombre').textContent=nombre; }
   if(equipo){ document.getElementById('d-equipo').textContent=equipo; }
   var okSal=salario && salario!=='—' && !isNaN(parseFloat(salario));
+  var okTarifa=tarifa && !isNaN(parseFloat(tarifa)) && parseFloat(tarifa)>0;
   var salTxt=okSal?parseFloat(salario).toFixed(2).replace(/\.00$/,''):'';
-  if(okSal) document.getElementById('d-salario').textContent='$'+salTxt+' USD/mes';
+  var tarifaTxt=okTarifa?parseFloat(tarifa).toFixed(2):'';
+  if(okTarifa) document.getElementById('d-salario').textContent='$'+tarifaTxt+' USD/HORA';
+  else if(okSal) document.getElementById('d-salario').textContent='$'+salTxt+' USD/mes';
   if(modal) document.getElementById('d-modal').textContent=modal;
-  if(horasDia && diasSemana){
-    var horarioTxt=horasDia+' horas diarias, '+(diasTexto|| (diasSemana+' dias por semana'));
-    if(horasSemana) horarioTxt+=' ('+horasSemana+' horas semanales)';
-    document.getElementById('c3-horario').textContent=horarioTxt;
+  if(horasSemana){
+    document.getElementById('c3-horario').textContent=horasSemana+' horas semanales';
   }
   if(equipo && equipo!=='—') document.getElementById('c1-eq').textContent=' en el equipo de '+equipo;
-  if(okSal){
-    var h='Los honorarios pactados son de $'+salTxt+' USD/mes para la modalidad '+modal;
-    if(tarifa && !isNaN(parseFloat(tarifa)) && parseFloat(tarifa)>0) h+=', equivalentes a $'+parseFloat(tarifa)+' USD por hora efectivamente trabajada';
-    h+='.';
+  if(okTarifa){
+    document.getElementById('c4-honor').textContent='El Prestador recibirá una tarifa de $'+tarifaTxt+' USD/HORA por cada hora efectivamente trabajada y validada mediante los registros de TeamLogger. Los feriados reconocidos en la cláusula 12 serán días de descanso remunerado. El Prestador no estará obligado a trabajarlos ni a recuperar esas horas. Si descansa, recibirá el pago equivalente a las horas que normalmente estuvieran programadas para ese día, calculado a la tarifa horaria ordinaria pactada. Si decide voluntariamente trabajar durante un feriado, recibirá únicamente la remuneración ordinaria correspondiente a ese día, calculada a la tarifa horaria ordinaria pactada, sin recargo adicional ni pago doble y sin acumular una segunda remuneración por el mismo feriado. El trabajo durante un feriado será opcional y deberá registrarse en TeamLogger. El cálculo de los honorarios se realizará con base en las horas validadas y las remuneraciones por feriados durante cada período de pago.';
+  } else if(okSal){
+    var h='Los honorarios pactados son de $'+salTxt+' USD/mes para la modalidad '+modal+'.';
     document.getElementById('c4-honor').textContent=h;
   }
   if(nombre) document.getElementById('firma-input').value=nombre;
@@ -167,7 +190,8 @@ async function firmar(){
   var nombre=p.get('nombre')||'';
   var equipo=p.get('equipo')||'';
   var salario=p.get('salario')||'';
-  var modal=p.get('modal')||'Full time';
+  var tarifa=p.get('tarifa')||(nombre==='Paula Milena Echeverria Diaz'?'2.50':'');
+  var modal=p.get('modal')||(nombre==='Paula Milena Echeverria Diaz'?'10 h/día · lunes a sábado · 60 h/semana':'Full time');
   var email=p.get('email')||'';
   if(!doc){err.textContent='Escribe tu numero de cedula o pasaporte.';err.style.display='block';return;}
   if(!dom){err.textContent='Escribe tu ciudad y pais de domicilio.';err.style.display='block';return;}
@@ -182,7 +206,7 @@ async function firmar(){
     headers:{'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},
     body:JSON.stringify({
       nombre:nombre, firma:firma, equipo:equipo,
-      salario:salario, modalidad:modal, email_va:email,
+      salario:salario, modalidad:okModalWithRate(modal, tarifa), email_va:email,
       fecha_firma:new Date(fecha+'T12:00:00').toISOString()
     })
   }).catch(function(e){console.warn('DB:',e);});
@@ -200,8 +224,8 @@ async function firmar(){
         +'<b>Documento de identidad:</b> '+esc(doc)+'<br>'
         +'<b>Domicilio:</b> '+esc(dom)+'<br>'
         +'<b>Equipo:</b> '+esc(equipo)+'<br>'
-        +'<b>Honorarios:</b> $'+esc(salario)+' USD/mes<br>'
-        +'<b>Modalidad:</b> '+esc(modal)+'<br>'
+        +(tarifa && !isNaN(parseFloat(tarifa)) && parseFloat(tarifa)>0 ? '<b>Honorarios:</b> $'+esc(parseFloat(tarifa).toFixed(2))+' USD/HORA<br>' : '<b>Honorarios:</b> $'+esc(salario)+' USD/mes<br>')
+        +'<b>Modalidad:</b> '+esc(okModalWithRate(modal, tarifa))+'<br>'
         +'<b>Version del contrato:</b> '+VERSION+'<br>'
         +'<b>Firma:</b> <em style="font-family:Georgia,serif;font-size:15px">'+esc(firma)+'</em><br>'
         +'<b>Fecha:</b> '+fechaFmt
